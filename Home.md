@@ -1,6 +1,9 @@
 Welcome to the GreenHub wiki! You can find topics in the sidebar on the right.
 
-## What is GreenHub
+1) [What is GreenHub?](https://github.com/hmatalonga/greenhub/wiki#what-is-greenhub)
+2) [Why making GreenHub?](https://github.com/hmatalonga/greenhub/wiki#why-making-greenhub)
+
+## What is GreenHub?
 **GreenHub** is a collaborative approach to power consumption analysis of Android devices.
 
 It is a platform compose of three distinct modules:
